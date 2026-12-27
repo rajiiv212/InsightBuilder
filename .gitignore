@@ -8,3 +8,4 @@ env/
 venv/
 local_app_data/
 .env
+.env.example
